@@ -1,6 +1,6 @@
 import random
 
-# computer selects random number between 1 and 10
+
 secret_number = random.randint(1, 20)
 
 print("Welcome to Number Guessing Game!")
@@ -22,4 +22,5 @@ while True:
         print("Congratulations! You guessed correctly.")
         print("Number was:", secret_number)
         print("Attempts taken:", attempts)
+
         break
